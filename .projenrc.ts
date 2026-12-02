@@ -5,7 +5,8 @@ import { KikodaOpenSourceProject, KikodaStandards } from './src/KikodaOpenSource
 
 const project = new typescript.TypeScriptProject({
   name: 'kikoda-projen-templates',
-  // description: undefined,  /* The description is just a string that helps people understand the purpose of the package. */
+  description:
+    'Reusable projen templates and components, providing standardized build configuration, tooling, and open-source documentation.',
   packageName: '@kikoda/projen-templates',
   packageManager: NodePackageManager.YARN_CLASSIC,
   repository: 'https://github.com/KikodaCode/kikoda-projen-templates.git',
@@ -19,6 +20,7 @@ const project = new typescript.TypeScriptProject({
   docgen: false,
   pullRequestTemplate: false,
   releaseToNpm: true,
+  npmTrustedPublishing: true,
   jestOptions: {
     jestConfig: {
       coveragePathIgnorePatterns: ['/node_modules/', '/test/mocks/'],
