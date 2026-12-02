@@ -1,5 +1,6 @@
 {
   "name": "@kikoda/projen-templates",
+  "description": "Reusable projen templates and components, providing standardized build configuration, tooling, and open-source documentation.",
   "repository": {
     "type": "git",
     "url": "https://github.com/KikodaCode/kikoda-projen-templates.git"
